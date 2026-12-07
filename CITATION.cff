@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the paper and this archive."
+title: "Data and code for: Simulating the production, transport, and observation of cetacean eDNA over large spatial scales"
+type: software
+license: MIT
+repository-code: "https://github.com/MMARINeDNA/JacobsonEtAl_FinWhaleSimulation"
+authors:
+  - {family-names: Jacobson, given-names: Eiren K.}
+  - {family-names: Xiong, given-names: Jilian}
+  - {family-names: Brandão-Dias, given-names: Pedro F. P.}
+  - {family-names: Guri, given-names: Gledis}
+  - {family-names: Liu, given-names: Owen R.}
+  - {family-names: Semmens, given-names: Brice X.}
+  - {family-names: Thomas, given-names: Len}
+  - {family-names: Wisely, given-names: Eldridge}
+  - {family-names: Shelton, given-names: A. Olaf}
+preferred-citation:
+  type: article
+  title: "Simulating the production, transport, and observation of cetacean eDNA over large spatial scales"
+  journal: "Methods in Ecology and Evolution"
+  year: 2026
+  authors:
+    - {family-names: Jacobson, given-names: Eiren K.}
+    - {family-names: Xiong, given-names: Jilian}
+    - {family-names: Brandão-Dias, given-names: Pedro F. P.}
+    - {family-names: Guri, given-names: Gledis}
+    - {family-names: Liu, given-names: Owen R.}
+    - {family-names: Semmens, given-names: Brice X.}
+    - {family-names: Thomas, given-names: Len}
+    - {family-names: Wisely, given-names: Eldridge}
+    - {family-names: Shelton, given-names: A. Olaf}

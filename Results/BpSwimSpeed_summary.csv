@@ -1,0 +1,13 @@
+"statistic","value"
+"n_tags",26
+"n_intervals",2093
+"interval_median_min",5.63333333333333
+"speed_median",1.11704305617825
+"speed_mean",1.22937487449137
+"speed_p95",2.59808119297859
+"speed_p99",4.28133062483776
+"speed_max",7.45589421216717
+"n_over_5ms",8
+"pct_over_5ms",0.382226469182991
+"disp_mean_km",0.469325286962086
+"disp_max_km",6.31561126038615
